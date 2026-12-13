@@ -320,3 +320,13 @@ body.tesla-home .site-header.overlay.scrolled .nav-toggle{color:var(--ink);borde
   .dl-steps li{padding-left:58px}
 }
 .download-page .section-intro{color:var(--muted)}
+
+.dl-ecosystem{background:#fff}
+.dl-eco-summary{max-width:820px}
+.dl-eco-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.dl-eco-card{background:var(--ivory,#faf7f0);border:1px solid #e7ddc8;border-radius:18px;padding:24px}
+.dl-eco-card h3{color:var(--navy);margin:0 0 10px;font-size:1.25rem}
+.dl-eco-card p{color:#3c4757;margin:0;line-height:1.6}
+.dl-eco-creators{max-width:820px;margin-top:24px;background:#fdf6e3;border:1px solid var(--gold);border-radius:var(--radius);padding:20px 24px;color:#4a3d1c}
+@media (max-width:900px){.dl-eco-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.dl-eco-grid{grid-template-columns:1fr}}
