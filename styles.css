@@ -330,3 +330,10 @@ body.tesla-home .site-header.overlay.scrolled .nav-toggle{color:var(--ink);borde
 .dl-eco-creators{max-width:820px;margin-top:24px;background:#fdf6e3;border:1px solid var(--gold);border-radius:var(--radius);padding:20px 24px;color:#4a3d1c}
 @media (max-width:900px){.dl-eco-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.dl-eco-grid{grid-template-columns:1fr}}
+
+/* Download buttons row + Uptodown variant (2026-12-18) */
+.dl-btn-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.dl-btn-uptodown{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:0 16px 36px rgba(8,30,58,.14)}
+.dl-btn-uptodown:hover{background:var(--navy);color:#fff}
+.dl-btn-uptodown .dl-btn-text small{color:var(--gold-dark)}
+.dl-btn-uptodown:hover .dl-btn-text small{color:#c8d4e4}
