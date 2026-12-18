@@ -63,11 +63,13 @@
       <p class="dl-sub"><strong>Organised mobility, in your pocket.</strong><br>
       Verified rides, landmark pickups and upfront fares — no app store needed.</p>
 
-      <a class="dl-btn" id="apkDownloadBtn" href="https://download.oruva.com.ng/" download data-apk-btn>
+      <a class="dl-btn" id="apkDownloadBtn" href="https://download.oruva.com.ng/Oruva-App-0.1.84.apk" download data-apk-btn>
         <svg class="dl-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
         <span class="dl-btn-text"><small>Direct APK download</small><strong>Download Oruva App</strong></span>
       </a>
-      <p class="dl-note" id="apkNote">Android only · The APK file saves straight into your phone&rsquo;s <strong>Downloads</strong> folder.</p>
+      <p class="dl-note" id="apkNote">Android only · Version 0.1.84 · Oruva-App-0.1.84.apk saves straight into your phone&rsquo;s <strong>Downloads</strong> folder.</p>
+      <p class="dl-note"><strong>Already have Oruva installed?</strong> This release uses Oruva&rsquo;s new signing key, so Android cannot update over the old app. Please uninstall the old Oruva app first, then install version 0.1.84 fresh and sign in again.</p>
+      <p class="dl-note">Official SHA-256 signing fingerprint:<br><code style="word-break:break-all">D8:5D:C2:B2:D7:FD:BA:1A:42:71:BA:E8:E1:5A:DE:AA:41:CD:B0:27:48:A0:83:F3:9E:A5:DA:7C:AD:0E:C5:F2</code></p>
       <p class="dl-guide-link"><a href="#install-guide">See the installation guide ↓</a></p>
 
       <div class="dl-phone" aria-hidden="true">
@@ -110,7 +112,8 @@
       <h2>Install Oruva in a few taps</h2>
       <p class="section-intro">Because the app comes directly from oruva.com.ng instead of an app store, Android may ask you to allow the install once. That is normal — here is exactly what to do.</p>
       <ol class="dl-steps">
-        <li><strong>Tap “Download Oruva App”</strong><span>The APK file downloads into your phone&rsquo;s Downloads folder. Wait for the download to finish.</span></li>
+        <li><strong>Uninstall the old Oruva app first (existing users)</strong><span>Version 0.1.84 uses Oruva&rsquo;s new signing key. Android will not install it over the old app, so uninstall the old Oruva app before installing this release. Then sign in again with your existing Oruva account.</span></li>
+        <li><strong>Tap “Download Oruva App”</strong><span>Oruva-App-0.1.84.apk downloads into your phone&rsquo;s Downloads folder. Wait for the download to finish.</span></li>
         <li><strong>Open the downloaded file</strong><span>Tap the download notification, or open your <em>Files</em> / <em>Downloads</em> app and tap the Oruva APK file.</span></li>
         <li><strong>Allow installs from your browser (if Android asks)</strong><span>Tap <em>Settings</em> on the prompt, switch on <em>Allow from this source</em> for your browser, then go back. On some phones: Settings → Apps → Special access → Install unknown apps → your browser → Allow.</span></li>
         <li><strong>Tap “Install”</strong><span>Android installs Oruva. If Play Protect asks, tap <em>Install anyway</em> — the file came from oruva.com.ng.</span></li>
@@ -128,13 +131,13 @@
       <h2>If something stops you</h2>
       <div class="faq dl-faq">
         <details><summary>My browser blocked the download</summary><p>Some browsers warn about APK files. Tap <em>Download anyway</em> / <em>Keep</em> to save the file — it is coming from oruva.com.ng, the official Oruva website. If the download still will not start, check your internet connection and try again, or use a different browser.</p></details>
-        <details><summary>Android says “App not installed”</summary><p>This usually means low storage space or an incomplete download. Free up some space, delete the APK from Downloads, download it again from this page, and install the fresh copy.</p></details>
+        <details><summary>Android says “App not installed”</summary><p>If you already have the old Oruva app, uninstall it first: version 0.1.84 uses a new signing key and cannot update over the old app. Otherwise this usually means low storage space or an incomplete download. Free up some space, delete the APK from Downloads, download it again from this page, and install the fresh copy.</p></details>
         <details><summary>I can&rsquo;t find the downloaded file</summary><p>Open your <em>Files</em> app and look in <em>Downloads</em>. The Oruva APK will be the most recent file there. You can also swipe down and tap the download-complete notification.</p></details>
         <details><summary>My phone is an older Android</summary><p>Keep your Android updated where possible. If the app will not install on a very old phone, you can still use Oruva in your browser at <a href="https://app.oruva.com.ng">app.oruva.com.ng</a> — no download needed.</p></details>
         <details><summary>Is there an iPhone version?</summary><p>This direct download is for Android phones. On iPhone, open <a href="https://app.oruva.com.ng">app.oruva.com.ng</a> in Safari and add it to your Home Screen for an app-like experience.</p></details>
       </div>
       <div class="dl-again">
-        <a class="dl-btn" href="https://download.oruva.com.ng/" download data-apk-btn>
+        <a class="dl-btn" href="https://download.oruva.com.ng/Oruva-App-0.1.84.apk" download data-apk-btn>
           <svg class="dl-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
           <span class="dl-btn-text"><small>Direct APK download</small><strong>Download Oruva App</strong></span>
         </a>
@@ -207,7 +210,7 @@
    Both download buttons use this address. David is connecting
    download.oruva.com.ng so its root serves/redirects to the APK
    with Content-Disposition: attachment. */
-var ORUVA_APK_URL = 'https://download.oruva.com.ng/';
+var ORUVA_APK_URL = 'https://download.oruva.com.ng/Oruva-App-0.1.84.apk';
 document.querySelectorAll('[data-apk-btn]').forEach(function(btn){ btn.href = ORUVA_APK_URL; });
 </script>
 <script src="app.js?v=3"></script>
