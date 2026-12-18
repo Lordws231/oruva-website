@@ -3,228 +3,63 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Download the Oruva App — Direct APK for Android | oruva.com.ng</title>
-<meta name="description" content="Download the Oruva Android app directly from oruva.com.ng. Tap the button, the APK saves to your phone's Downloads folder, then follow the simple installation guide.">
+<title>Download the Oruva App | oruva.com.ng</title>
+<meta name="description" content="Download the Oruva Android app and see what we are building: organised rides, marketplace, community, music, cinema and payments in one app.">
 <link rel="canonical" href="https://oruva.com.ng/download.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Oruva Transportation Services">
-<meta property="og:title" content="Download the Oruva App — Direct APK for Android">
-<meta property="og:description" content="Get organised mobility on your Android phone: verified rides, landmark pickups and upfront fares. Direct APK download from oruva.com.ng, with a step-by-step installation guide.">
+<meta property="og:title" content="Download the Oruva App">
+<meta property="og:description" content="Download the Oruva Android app and see what we are building: organised rides, marketplace, community, music, cinema and payments in one app.">
 <meta property="og:url" content="https://oruva.com.ng/download.html">
 <meta property="og:image" content="https://oruva.com.ng/assets/oruva-logo.jpg">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/oruva-mark.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=16">
 </head>
-<body class="download-page">
-<!--
-  ============================================================
-  APK DOWNLOAD LINK
-  The button address is set in ONE place: ORUVA_APK_URL at the
-  bottom of this file (the download subdomain root).
-  David: please make that root address serve the APK file
-  itself (or redirect to it) with
-  Content-Disposition: attachment
-  so tapping the button downloads the APK straight into the
-  phone's Downloads folder. Test on an Android phone before
-  this page is published.
-  ============================================================
--->
-<header class="site-header dl-header" id="top">
+<body class="tesla-home">
+<header class="site-header overlay" id="top">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="Oruva home">
       <img src="assets/oruva-mark.jpg" alt="Oruva emblem" class="brand-mark">
       <span class="brand-text">ORUVA<small>TRANSPORTATION SERVICES</small></span>
     </a>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
-      <a href="why-oruva.html">Why Oruva</a>
       <a href="features.html">Features</a>
-      <a href="impact.html">Impact</a>
-      <a href="entertainment.html">Entertainment</a>
-      <a href="orva.html">ORVA</a>
-      <a href="community.html">Community</a>
-      <a href="partners.html">Partners</a>
-      <a href="download.html" class="active">Download</a>
-      <a class="nav-cta" href="investors.html">For Investors</a>
+      <a href="investors.html">For Investors</a>
+      <a class="nav-cta" href="download.html">Download App</a>
     </nav>
+    <div class="header-actions"><a class="download-oruva" href="download.html">Download</a><a class="open-app" href="https://app.oruva.com.ng/welcome">Open App</a></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
 </header>
 <main>
-  <section class="dl-hero">
-    <div class="wrap dl-hero-inner">
-      <p class="eyebrow dl-eyebrow">Oruva for Android</p>
-      <h1>Get the Oruva App<br>on Your Phone</h1>
-      <p class="dl-sub"><strong>Organised mobility, in your pocket.</strong><br>
-      Verified rides, landmark pickups and upfront fares — no app store needed.</p>
-
-      <div class="dl-btn-row">
-      <a class="dl-btn" id="apkDownloadBtn" href="https://download.oruva.com.ng/Oruva-App-0.1.84.apk" download data-apk-btn>
-        <svg class="dl-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
-        <span class="dl-btn-text"><small>Direct APK download</small><strong>Download Oruva App</strong></span>
-      </a>
-        <a class="dl-btn dl-btn-uptodown" href="https://oruva.en.uptodown.com/android" target="_blank" rel="noopener">
-          <svg class="dl-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
-          <span class="dl-btn-text"><small>Also on Uptodown</small><strong>Download on Uptodown</strong></span>
-        </a>
-      </div>
-      <p class="dl-note" id="apkNote">Android only · Version 0.1.84 · Oruva-App-0.1.84.apk saves straight into your phone&rsquo;s <strong>Downloads</strong> folder.</p>
-      <p class="dl-note"><strong>Already have Oruva installed?</strong> This release uses Oruva&rsquo;s new signing key, so Android cannot update over the old app. Please uninstall the old Oruva app first, then install version 0.1.84 fresh and sign in again.</p>
-      <p class="dl-note">Official SHA-256 signing fingerprint:<br><code style="word-break:break-all">D8:5D:C2:B2:D7:FD:BA:1A:42:71:BA:E8:E1:5A:DE:AA:41:CD:B0:27:48:A0:83:F3:9E:A5:DA:7C:AD:0E:C5:F2</code></p>
-      <p class="dl-guide-link"><a href="#install-guide">See the installation guide ↓</a></p>
-
-      <div class="dl-phone" aria-hidden="true">
-        <div class="dl-phone-notch"></div>
-        <div class="dl-screen">
-          <div class="dl-app-head">
-            <img src="assets/oruva-mark.jpg" alt="">
-            <div><strong>ORUVA</strong><span>Organised Mobility</span></div>
-          </div>
-          <p class="dl-app-hello">Where are you<br>going today?</p>
-          <div class="dl-field"><span class="dl-dot dl-dot-from"></span><div><small>Pickup</small><strong>Your landmark</strong></div></div>
-          <div class="dl-field"><span class="dl-dot dl-dot-to"></span><div><small>Destination</small><strong>Where to?</strong></div></div>
-          <div class="dl-app-cta">Book a ride</div>
-          <div class="dl-app-chips"><span>🚗 Rides</span><span>📦 Delivery</span><span>👥 Community</span></div>
-          <div class="dl-app-nav"><span class="on">⌂<small>Home</small></span><span>◈<small>Rides</small></span><span>🎮<small>Play</small></span><span>●<small>Profile</small></span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section class="section dl-ecosystem" id="inside-oruva">
-    <div class="wrap">
-      <p class="eyebrow">More than rides</p>
-      <h2>Social, Games, Music and Cinema — in one app</h2>
-      <p class="section-intro dl-eco-summary">Everything you do on Facebook, Instagram, Twitter/X and TikTok — post, follow, share, watch and play — now in one Oruva app, alongside your rides. Oruva is independent and not affiliated with those platforms.</p>
-      <div class="dl-eco-grid">
-        <article class="dl-eco-card"><h3>Social</h3><p>Post your thoughts and moments, follow people, make friends, join the community and share short-form content.</p></article>
-        <article class="dl-eco-card"><h3>Games</h3><p>Play instantly in the Entertainment Hub — including Ludo — with no separate game downloads.</p></article>
-        <article class="dl-eco-card"><h3>Music</h3><p>Listen to music, discover artists and follow creators. Content creators can build a profile and upload their music.</p></article>
-        <article class="dl-eco-card"><h3>Cinema</h3><p>Watch films and videos, follow channels and discover new stories. Creators can upload their films and videos to their channel.</p></article>
-      </div>
-      <p class="dl-eco-creators"><strong>For content creators:</strong> upload your content across Social, Music and Cinema, build your audience and grow with the Oruva community.</p>
-    </div>
-  </section>
-
-  <section class="section" id="install-guide">
-    <div class="wrap reveal">
-      <p class="eyebrow">Installation guide</p>
-      <h2>Install Oruva in a few taps</h2>
-      <p class="section-intro">Because the app comes directly from oruva.com.ng instead of an app store, Android may ask you to allow the install once. That is normal — here is exactly what to do.</p>
-      <ol class="dl-steps">
-        <li><strong>Uninstall the old Oruva app first (existing users)</strong><span>Version 0.1.84 uses Oruva&rsquo;s new signing key. Android will not install it over the old app, so uninstall the old Oruva app before installing this release. Then sign in again with your existing Oruva account.</span></li>
-        <li><strong>Tap “Download Oruva App”</strong><span>Oruva-App-0.1.84.apk downloads into your phone&rsquo;s Downloads folder. Wait for the download to finish.</span></li>
-        <li><strong>Open the downloaded file</strong><span>Tap the download notification, or open your <em>Files</em> / <em>Downloads</em> app and tap the Oruva APK file.</span></li>
-        <li><strong>Allow installs from your browser (if Android asks)</strong><span>Tap <em>Settings</em> on the prompt, switch on <em>Allow from this source</em> for your browser, then go back. On some phones: Settings → Apps → Special access → Install unknown apps → your browser → Allow.</span></li>
-        <li><strong>Tap “Install”</strong><span>Android installs Oruva. If Play Protect asks, tap <em>Install anyway</em> — the file came from oruva.com.ng.</span></li>
-        <li><strong>Open Oruva and sign in</strong><span>Tap <em>Open</em>, then create your account or sign in with your existing Oruva account. Every road has a way home.</span></li>
-      </ol>
-      <div class="dl-safety">
-        <strong>Stay safe:</strong> only download the Oruva app from <strong>oruva.com.ng</strong> or our official Uptodown listing linked on this page. Never install an “Oruva” APK sent by a stranger or from another website. After installing, you can switch the browser&rsquo;s “Install unknown apps” permission back off if you wish.
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-soft">
-    <div class="wrap">
-      <p class="eyebrow">Troubleshooting</p>
-      <h2>If something stops you</h2>
-      <div class="faq dl-faq">
-        <details><summary>My browser blocked the download</summary><p>Some browsers warn about APK files. Tap <em>Download anyway</em> / <em>Keep</em> to save the file — it is coming from oruva.com.ng, the official Oruva website. If the download still will not start, check your internet connection and try again, or use a different browser.</p></details>
-        <details><summary>Android says “App not installed”</summary><p>If you already have the old Oruva app, uninstall it first: version 0.1.84 uses a new signing key and cannot update over the old app. Otherwise this usually means low storage space or an incomplete download. Free up some space, delete the APK from Downloads, download it again from this page, and install the fresh copy.</p></details>
-        <details><summary>I can&rsquo;t find the downloaded file</summary><p>Open your <em>Files</em> app and look in <em>Downloads</em>. The Oruva APK will be the most recent file there. You can also swipe down and tap the download-complete notification.</p></details>
-        <details><summary>My phone is an older Android</summary><p>Keep your Android updated where possible. If the app will not install on a very old phone, you can still use Oruva in your browser at <a href="https://app.oruva.com.ng">app.oruva.com.ng</a> — no download needed.</p></details>
-        <details><summary>Is there an iPhone version?</summary><p>This direct download is for Android phones. On iPhone, open <a href="https://app.oruva.com.ng">app.oruva.com.ng</a> in Safari and add it to your Home Screen for an app-like experience.</p></details>
-      </div>
-      <div class="dl-again">
-        <div class="dl-btn-row">
-        <a class="dl-btn" href="https://download.oruva.com.ng/Oruva-App-0.1.84.apk" download data-apk-btn>
-          <svg class="dl-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
-          <span class="dl-btn-text"><small>Direct APK download</small><strong>Download Oruva App</strong></span>
-        </a>
-        <a class="dl-btn dl-btn-uptodown" href="https://oruva.en.uptodown.com/android" target="_blank" rel="noopener">
-          <svg class="dl-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
-          <span class="dl-btn-text"><small>Also on Uptodown</small><strong>Download on Uptodown</strong></span>
-        </a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="panel" id="download">
+  <div class="panel-bg" style="--hero-img:url('assets/img/hero-street.jpg');--hero-pos:center"></div>
+  <div class="panel-top reveal">
+    <p class="panel-eyebrow">Oruva · Android App</p>
+    <h1>Download the Oruva App</h1>
+    <p class="panel-sub">See what we are building: organised rides, a local marketplace, community, live rooms, music, cinema, games and payments in one app.</p>
+  </div>
+  <div class="panel-actions reveal">
+    <a class="pbtn pbtn-gold" href="https://download.oruva.com.ng/Oruva-App-0.1.84.apk" download>Download Oruva App 0.1.84 (Android)</a>
+    <a class="pbtn pbtn-glass" href="https://oruva.en.uptodown.com/android" target="_blank" rel="noopener">Download on Uptodown</a>
+    <a class="pbtn pbtn-glass" href="https://app.oruva.com.ng/welcome">Open the Web App</a>
+  </div>
+  <div class="panel-top reveal">
+    <p class="panel-sub">Version 0.1.84 · Android · about 156 MB · Updated 18 December 2026. Already have Oruva installed? This release uses Oruva’s new signing key, so Android cannot update over the old app: uninstall the old Oruva app first, then install version 0.1.84 fresh and sign in again. Official SHA-256 signing fingerprint: D8:5D:C2:B2:D7:FD:BA:1A:42:71:BA:E8:E1:5A:DE:AA:41:CD:B0:27:48:A0:83:F3:9E:A5:DA:7C:AD:0E:C5:F2</p>
+  </div>
+</section>
 </main>
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div>
-      <img src="assets/oruva-mark.jpg" alt="Oruva emblem" class="footer-mark">
-      <p><strong>ORUVA</strong> — Transportation Services<br>Organised, technology-driven mobility for Nigeria &amp; Africa.</p>
-    </div>
-    <nav aria-label="Footer">
-      <strong class="footer-heading">Explore Oruva</strong>
-      <a href="about.html">About &amp; Mission</a><a href="why-oruva.html">Why Oruva</a><a href="features.html">Features</a>
-      <a href="impact.html">Impact</a><a href="entertainment.html">Entertainment Hub</a><a href="orva.html">ORVA Ecosystem</a>
-      <a href="community.html">Community</a><a href="partners.html">Partners</a><a href="roadmap.html">Roadmap</a>
-      <a href="investors.html">For Investors</a><a href="faq.html">FAQ</a><a href="download.html">Download the App</a>
-      <a href="https://points.oruva.com.ng">Oruva Points</a>
-    </nav>
-    <nav aria-label="Contact Oruva by email">
-      <strong class="footer-heading">Contact us</strong>
-      <a href="mailto:support@oruva.com.ng">✉️ &nbsp;Support — support@oruva.com.ng</a>
-      <a href="mailto:complaints@oruva.com.ng">✉️ &nbsp;Complaints — complaints@oruva.com.ng</a>
-      <a href="mailto:partners@oruva.com.ng">✉️ &nbsp;Partners &amp; investors — partners@oruva.com.ng</a>
-    </nav>
-    <nav aria-label="Official social media">
-      <strong class="footer-heading">Follow Oruva</strong>
-      <a href="https://x.com/Oruvatransport" target="_blank" rel="noopener">𝕏 &nbsp;X — @Oruvatransport</a>
-      <a href="https://www.instagram.com/oruvatransportation" target="_blank" rel="noopener">📸 &nbsp;Instagram — @oruvatransportation</a>
-      <a href="https://www.threads.net/@oruvatransportation" target="_blank" rel="noopener">🧵 &nbsp;Threads — @oruvatransportation</a>
-      <a href="https://www.facebook.com/Oruvatransport" target="_blank" rel="noopener">📘 &nbsp;Facebook — @Oruvatransport</a>
-      <a href="https://discord.gg/6G67trYsMw" target="_blank" rel="noopener">🎮 &nbsp;Discord — Join the Oruva server</a>
-    </nav>
-    <p class="footer-base">© 2026 Oruva Transportation Services · oruva.com.ng · <a href="#" data-cookie-settings>Cookie Settings</a> · Every road has a way home.</p>
+  <div class="wrap">
+    <p><strong>Oruva Transportation Services</strong> · Comfort and Safety at Every Destination.</p>
+    <p><a href="index.html">Back to oruva.com.ng</a></p>
   </div>
 </footer>
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" aria-hidden="true">
-  <div class="cookie-view" id="cookieMainView">
-    <h2 class="cookie-title">Help Us Improve Our Website with Cookies</h2>
-    <p class="cookie-text">We use cookies and process data from your device to analyze website performance, personalize content, and improve your experience. Your consent includes data transfers outside of the country you're located. View <a href="#" id="cookieSettingsLink">Cookie Settings</a> for more information.</p>
-    <div class="cookie-actions">
-      <button type="button" class="cookie-btn cookie-btn-primary" id="cookieAccept">Accept</button>
-      <button type="button" class="cookie-btn cookie-btn-light" id="cookieReject">Reject</button>
-    </div>
-  </div>
-  <div class="cookie-view" id="cookieSettingsView" hidden>
-    <h2 class="cookie-title">Cookie Settings</h2>
-    <div class="cookie-row">
-      <div><strong>Strictly Necessary</strong><p>Required for the website to work — security and your saved choices. Always active.</p></div>
-      <span class="cookie-locked">Always on</span>
-    </div>
-    <div class="cookie-row">
-      <div><strong>Analytics &amp; Performance</strong><p>Helps us understand which pages people visit so we can improve them.</p></div>
-      <label class="cookie-switch"><input type="checkbox" id="cookieAnalytics"><span></span></label>
-    </div>
-    <div class="cookie-row">
-      <div><strong>Personalization &amp; Marketing</strong><p>Lets us tailor content and measure how our campaigns perform.</p></div>
-      <label class="cookie-switch"><input type="checkbox" id="cookieMarketing"><span></span></label>
-    </div>
-    <div class="cookie-actions">
-      <button type="button" class="cookie-btn cookie-btn-primary" id="cookieSave">Save My Settings</button>
-      <button type="button" class="cookie-btn cookie-btn-light" id="cookieAcceptAll">Accept All</button>
-    </div>
-  </div>
-</div>
-<script>
-/* ===== THE ONE PLACE THE APK ADDRESS IS SET =====
-   Both download buttons use this address. David is connecting
-   download.oruva.com.ng so its root serves/redirects to the APK
-   with Content-Disposition: attachment. */
-var ORUVA_APK_URL = 'https://download.oruva.com.ng/Oruva-App-0.1.84.apk';
-document.querySelectorAll('[data-apk-btn]').forEach(function(btn){ btn.href = ORUVA_APK_URL; });
-</script>
-<script src="app.js?v=3"></script>
+<script src="app.js"></script>
 </body>
 </html>
